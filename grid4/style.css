@@ -1,0 +1,16 @@
+body{
+    height: 100vh;
+    display: grid;
+    margin: 0px;
+    padding: 0px;
+}
+
+.container {
+    display:grid;
+    grid-template-rows: 2fr 1fr 1fr 1fr;
+}
+
+.item1 { 
+    margin: 10px;
+    background-color: rgb(0, 0, 0);
+}
